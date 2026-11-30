@@ -1,6 +1,6 @@
 # GameResourceManager
 
-> **Multi-Game Background Optimizer** (`SJSP-002`)  
+> **Multi-Game Background Optimizer**
 > 현재 활성화된(포커스된) 게임 창에만 오디오와 CPU·RAM 리소스를 집중하고, 백그라운드 게임은 1.0초 디바운스 오디오 제어 및 30초 지연 메모리 정리를 자동 수행하며, 필요 시 창 숨기기(트레이화)와 3중 안전 복구까지 지원하는 Windows 데스크톱 유틸리티입니다.
 
 ---
